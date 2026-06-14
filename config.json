@@ -1,0 +1,68 @@
+{
+  "downloadPath": "./downloads",
+  "promptOnAdd": true,
+  "port": 0,
+  "secure": 1,
+  "encryption": "enabled",
+  "enableUpnp": true,
+  "enableNatPmp": true,
+  "bandwidth": {
+    "globalDl": 0,
+    "globalUl": 0
+  },
+  "queue": {
+    "maxActiveDownloads": 5,
+    "seedRatio": 0,
+    "seedTime": 0
+  },
+  "labels": {},
+  "categories": {},
+  "boost": {
+    "enabled": false
+  },
+  "schedule": {
+    "enabled": false,
+    "mon": [],
+    "tue": [],
+    "wed": [],
+    "thu": [],
+    "fri": [],
+    "sat": [],
+    "sun": []
+  },
+  "rss": {
+    "feeds": [],
+    "filters": [],
+    "pollInterval": 15
+  },
+  "search": {
+    "jackettUrl": "",
+    "jackettApiKey": "",
+    "enabled": false
+  },
+  "webhooks": {
+    "discord": "",
+    "telegram": "",
+    "slack": "",
+    "onDownloadComplete": false,
+    "onError": false
+  },
+  "ui": {
+    "theme": "dark",
+    "showColumn": {
+      "name": true,
+      "status": true,
+      "size": true,
+      "progress": true,
+      "speed": true,
+      "eta": true
+    }
+  },
+  "connection": {
+    "maxConns": 100,
+    "maxConnsPerTorrent": 25,
+    "enableDht": true,
+    "enablePex": true,
+    "enableLsd": true
+  }
+}

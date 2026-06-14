@@ -1,0 +1,13 @@
+node_modules/
+downloads/
+config.json
+session.json
+.env
+*.zip
+*.exe
+dist/
+.idea/
+.vscode/
+*.log
+server_stdout.txt
+server_stderr.txt
